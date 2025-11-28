@@ -387,7 +387,7 @@ public class CompleteLifecycleExample : Script
 
 ## 相关文档
 
-- [[C#-脚本开发指南]]
+- [[脚本开发指南]]
 - [[组件系统]]
 - [[物理系统]]
 
